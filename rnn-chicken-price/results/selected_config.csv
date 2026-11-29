@@ -1,0 +1,2 @@
+"config_id","architecture","learning_rate","epochs","activation","completed_fits","eligible","mean_mape_pct","sd_mape_pct","total_hidden_nodes","rank"
+"C24","3+2",0.05,500,"Gompertz",9,TRUE,6.85221170406187,3.19264121161651,5,1

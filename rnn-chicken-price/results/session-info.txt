@@ -1,0 +1,30 @@
+R version 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_Indonesia.utf8  LC_CTYPE=English_Indonesia.utf8
+[3] LC_MONETARY=English_Indonesia.utf8 LC_NUMERIC=C
+[5] LC_TIME=English_Indonesia.utf8
+
+time zone: Asia/Jakarta
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices datasets  utils     methods   base
+
+loaded via a namespace (and not attached):
+ [1] zoo_1.9-1       compiler_4.6.2  astsa_2.5       parallel_4.6.2
+ [5] tools_4.6.2     xts_0.14.3      curl_8.2.0      quantmod_0.4.29
+ [9] grid_4.6.2      TTR_0.24.4      sigmoid_1.4.0   rnn_1.9.1
+[13] renv_1.3.1      lattice_0.23-1
+
+Direct dependencies
+astsa 2.5
+quantmod 0.4.29
+zoo 1.9-1
+rnn 1.9.1
+ggplot2 4.0.4

@@ -2,6 +2,10 @@
 
 A Dockerized RStudio server with configurable authentication.
 
+## Time Series Coursework
+
+The [RNN chicken price forecasting assignment](rnn-chicken-price/report.md) includes the experiment results, plots, and instructions for running the R scripts locally with `renv`.
+
 ## Quick Start
 
 ```bash

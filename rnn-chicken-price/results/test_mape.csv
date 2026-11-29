@@ -1,0 +1,9 @@
+"protocol","model_id","n","mape_pct"
+"book","monthly_refit",6,0.440834965952944
+"book","model_2",6,1.57146330643112
+"book","model_1",6,2.40881155179588
+"walk_forward","naive_last_price",6,0.286296663028885
+"walk_forward","selected_rnn",6,0.806745464398083
+"walk_forward","model_2",6,1.27834740064628
+"walk_forward","monthly_refit",6,2.61826022830759
+"walk_forward","model_1",6,3.04932686731426
