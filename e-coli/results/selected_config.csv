@@ -1,0 +1,2 @@
+"config_id","architecture","learning_rate","epochs","completed_fits","eligible","mean_mape_pct","sd_mape_pct","hidden_layers","total_nodes","rank"
+"M02","8",0.03,300,6,TRUE,30.0489277864348,5.71752702903278,1,8,1

@@ -11,7 +11,8 @@ RUN install2.r --error --skipinstalled \
     forecast \
     tseries \
     lmtest \
-    gstar
+    gstar \
+    tscount
 
 # Expose the RStudio port
 EXPOSE 8787
