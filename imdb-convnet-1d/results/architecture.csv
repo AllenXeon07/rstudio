@@ -1,0 +1,16 @@
+"model_id","urutan","layer","output_shape","parameter"
+"cnn_buku",1,"Embedding","500, 128",1280000
+"cnn_buku",2,"Conv1D","494, 32",28704
+"cnn_buku",3,"MaxPooling1D","98, 32",0
+"cnn_buku",4,"Conv1D","92, 32",7200
+"cnn_buku",5,"GlobalMaxPooling1D","32",0
+"cnn_buku",6,"Dense","1",33
+"cnn_sigmoid",1,"Embedding","500, 128",1280000
+"cnn_sigmoid",2,"Conv1D","494, 32",28704
+"cnn_sigmoid",3,"MaxPooling1D","98, 32",0
+"cnn_sigmoid",4,"Conv1D","92, 32",7200
+"cnn_sigmoid",5,"GlobalMaxPooling1D","32",0
+"cnn_sigmoid",6,"Dense","1",33
+"lstm",1,"Embedding","500, 128",1280000
+"lstm",2,"LSTM","32",20608
+"lstm",3,"Dense","1",33

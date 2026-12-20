@@ -1,0 +1,3 @@
+"data","ulasan","positif_pct","median_kata","lebih_dari_500_kata_pct"
+"training",25000,50,178,8.432
+"test",25000,50,174,7.7

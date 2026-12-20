@@ -6,6 +6,8 @@ A Dockerized RStudio server with configurable authentication.
 
 The [RNN chicken price forecasting assignment](rnn-chicken-price/report.md) includes the experiment results, plots, and instructions for running the R scripts locally with `renv`.
 
+The [IMDB sentiment classification with a 1D convnet assignment](imdb-convnet-1d/report.md) compares a 1D convnet with an LSTM and includes the results, plots, and R notebooks for Google Colab.
+
 ## Quick Start
 
 ```bash

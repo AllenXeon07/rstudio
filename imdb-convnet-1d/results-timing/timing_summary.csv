@@ -1,0 +1,4 @@
+model,median_detik,tercepat,terlama,epoch_pertama
+"Convnet, XLA aktif",15.2675,3.980,27.637,39.082000
+"Convnet, XLA mati",2.2455,2.208,2.953,6.040333
+LSTM,4.6985,4.177,5.900,5.793000
