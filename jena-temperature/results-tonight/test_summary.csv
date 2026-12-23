@@ -1,0 +1,2 @@
+"model_id","test_mae_mean","test_mae_sd","epochs","seconds_mean"
+"lstm64",0.276858259315954,0.00117609965591985,5,330.769

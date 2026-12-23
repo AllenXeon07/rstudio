@@ -1,0 +1,2 @@
+"model_id","seed","test_mae","epochs","seconds"
+"gru_book",2018,0.282346755091071,1,178.243

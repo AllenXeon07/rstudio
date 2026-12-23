@@ -1,0 +1,593 @@
+Starting full-window validation sweep: Tue Dec 22 03:45:44 PM UTC 2026
+
+Attaching package: ‘tensorflow’
+
+The following objects are masked from ‘package:keras3’:
+
+    set_random_seed, shape
+
+cnn_book / seed 2018
+/root/.cache/R/reticulate/uv/cache/archive-v0/hGLhjPF-um4e2Rgy/lib/python3.13/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a generator. The generator is expected to yield already-shuffled data.
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/3
+fixed validation MAE: 0.4198
+100/100 - 37s - 375ms/step - loss: 0.4565 - mae: 0.4565
+Epoch 2/3
+fixed validation MAE: 0.4477
+100/100 - 38s - 376ms/step - loss: 0.4146 - mae: 0.4146
+Epoch 3/3
+fixed validation MAE: 0.4409
+100/100 - 30s - 305ms/step - loss: 0.4066 - mae: 0.4066
+cnn_book / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.4218
+100/100 - 37s - 374ms/step - loss: 0.4530 - mae: 0.4530
+Epoch 2/3
+fixed validation MAE: 0.4122
+100/100 - 37s - 366ms/step - loss: 0.4179 - mae: 0.4179
+Epoch 3/3
+fixed validation MAE: 0.4130
+100/100 - 35s - 347ms/step - loss: 0.3996 - mae: 0.3996
+cnn_book / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.4318
+100/100 - 34s - 340ms/step - loss: 0.4677 - mae: 0.4677
+Epoch 2/3
+fixed validation MAE: 0.4165
+100/100 - 38s - 375ms/step - loss: 0.4266 - mae: 0.4266
+Epoch 3/3
+fixed validation MAE: 0.4096
+100/100 - 34s - 341ms/step - loss: 0.4080 - mae: 0.4080
+rnn32 / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.2956
+100/100 - 42s - 421ms/step - loss: 0.3824 - mae: 0.3824
+Epoch 2/3
+fixed validation MAE: 0.2828
+100/100 - 40s - 404ms/step - loss: 0.3243 - mae: 0.3243
+Epoch 3/3
+fixed validation MAE: 0.2794
+100/100 - 39s - 389ms/step - loss: 0.3180 - mae: 0.3180
+rnn32 / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.2902
+100/100 - 44s - 437ms/step - loss: 0.4027 - mae: 0.4027
+Epoch 2/3
+fixed validation MAE: 0.2790
+100/100 - 39s - 393ms/step - loss: 0.3288 - mae: 0.3288
+Epoch 3/3
+fixed validation MAE: 0.2771
+100/100 - 38s - 384ms/step - loss: 0.3179 - mae: 0.3179
+rnn32 / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.2919
+100/100 - 37s - 365ms/step - loss: 0.3788 - mae: 0.3788
+Epoch 2/3
+fixed validation MAE: 0.2835
+100/100 - 39s - 385ms/step - loss: 0.3230 - mae: 0.3230
+Epoch 3/3
+fixed validation MAE: 0.2779
+100/100 - 36s - 356ms/step - loss: 0.3239 - mae: 0.3239
+lstm32 / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.2731
+100/100 - 73s - 731ms/step - loss: 0.3459 - mae: 0.3459
+Epoch 2/3
+fixed validation MAE: 0.2736
+100/100 - 70s - 703ms/step - loss: 0.3038 - mae: 0.3038
+Epoch 3/3
+fixed validation MAE: 0.2695
+100/100 - 70s - 698ms/step - loss: 0.3017 - mae: 0.3017
+lstm32 / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.2852
+100/100 - 49s - 489ms/step - loss: 0.3655 - mae: 0.3655
+Epoch 2/3
+fixed validation MAE: 0.2713
+100/100 - 45s - 450ms/step - loss: 0.3058 - mae: 0.3058
+Epoch 3/3
+fixed validation MAE: 0.2711
+100/100 - 44s - 444ms/step - loss: 0.3015 - mae: 0.3015
+lstm32 / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.2784
+100/100 - 46s - 457ms/step - loss: 0.3433 - mae: 0.3433
+Epoch 2/3
+fixed validation MAE: 0.2763
+100/100 - 44s - 436ms/step - loss: 0.3058 - mae: 0.3058
+Epoch 3/3
+fixed validation MAE: 0.2695
+100/100 - 47s - 471ms/step - loss: 0.3065 - mae: 0.3065
+lstm64 / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.2762
+100/100 - 92s - 923ms/step - loss: 0.3286 - mae: 0.3286
+Epoch 2/3
+fixed validation MAE: 0.2697
+100/100 - 103s - 1s/step - loss: 0.3015 - mae: 0.3015
+Epoch 3/3
+fixed validation MAE: 0.2685
+100/100 - 108s - 1s/step - loss: 0.2997 - mae: 0.2997
+lstm64 / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.2791
+100/100 - 108s - 1s/step - loss: 0.3321 - mae: 0.3321
+Epoch 2/3
+fixed validation MAE: 0.2674
+100/100 - 95s - 949ms/step - loss: 0.3038 - mae: 0.3038
+Epoch 3/3
+fixed validation MAE: 0.2677
+100/100 - 96s - 957ms/step - loss: 0.2987 - mae: 0.2987
+lstm64 / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.2757
+100/100 - 108s - 1s/step - loss: 0.3314 - mae: 0.3314
+Epoch 2/3
+fixed validation MAE: 0.2808
+100/100 - 96s - 960ms/step - loss: 0.3021 - mae: 0.3021
+Epoch 3/3
+fixed validation MAE: 0.2702
+100/100 - 96s - 963ms/step - loss: 0.3046 - mae: 0.3046
+gru32 / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.2735
+100/100 - 42s - 421ms/step - loss: 0.3598 - mae: 0.3598
+Epoch 2/3
+fixed validation MAE: 0.2711
+100/100 - 40s - 401ms/step - loss: 0.3068 - mae: 0.3068
+Epoch 3/3
+fixed validation MAE: 0.2696
+100/100 - 40s - 396ms/step - loss: 0.3048 - mae: 0.3048
+gru32 / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.2768
+100/100 - 42s - 423ms/step - loss: 0.3215 - mae: 0.3215
+Epoch 2/3
+fixed validation MAE: 0.2696
+100/100 - 41s - 410ms/step - loss: 0.3073 - mae: 0.3073
+Epoch 3/3
+fixed validation MAE: 0.2723
+100/100 - 41s - 412ms/step - loss: 0.3039 - mae: 0.3039
+gru32 / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.2858
+100/100 - 43s - 431ms/step - loss: 0.3819 - mae: 0.3819
+Epoch 2/3
+fixed validation MAE: 0.2786
+100/100 - 36s - 364ms/step - loss: 0.3081 - mae: 0.3081
+Epoch 3/3
+fixed validation MAE: 0.2719
+100/100 - 37s - 373ms/step - loss: 0.3106 - mae: 0.3106
+gru64 / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.2706
+100/100 - 88s - 877ms/step - loss: 0.3315 - mae: 0.3315
+Epoch 2/3
+fixed validation MAE: 0.2742
+100/100 - 85s - 854ms/step - loss: 0.3070 - mae: 0.3070
+Epoch 3/3
+fixed validation MAE: 0.2678
+100/100 - 90s - 897ms/step - loss: 0.3053 - mae: 0.3053
+gru64 / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.2730
+100/100 - 84s - 840ms/step - loss: 0.3290 - mae: 0.3290
+Epoch 2/3
+fixed validation MAE: 0.2688
+100/100 - 86s - 859ms/step - loss: 0.3075 - mae: 0.3075
+Epoch 3/3
+fixed validation MAE: 0.2699
+100/100 - 88s - 875ms/step - loss: 0.3044 - mae: 0.3044
+gru64 / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.2763
+100/100 - 87s - 875ms/step - loss: 0.3397 - mae: 0.3397
+Epoch 2/3
+fixed validation MAE: 0.2832
+100/100 - 85s - 850ms/step - loss: 0.3056 - mae: 0.3056
+Epoch 3/3
+fixed validation MAE: 0.2713
+100/100 - 86s - 857ms/step - loss: 0.3098 - mae: 0.3098
+cnn_gru32 / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.3197
+100/100 - 25s - 247ms/step - loss: 0.3751 - mae: 0.3751
+Epoch 2/3
+fixed validation MAE: 0.2885
+100/100 - 24s - 235ms/step - loss: 0.3280 - mae: 0.3280
+Epoch 3/3
+fixed validation MAE: 0.2809
+100/100 - 26s - 262ms/step - loss: 0.3185 - mae: 0.3185
+cnn_gru32 / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.3129
+100/100 - 25s - 250ms/step - loss: 0.3670 - mae: 0.3670
+Epoch 2/3
+fixed validation MAE: 0.2801
+100/100 - 23s - 228ms/step - loss: 0.3222 - mae: 0.3222
+Epoch 3/3
+fixed validation MAE: 0.2819
+100/100 - 23s - 229ms/step - loss: 0.3129 - mae: 0.3129
+cnn_gru32 / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3075
+100/100 - 24s - 243ms/step - loss: 0.3796 - mae: 0.3796
+Epoch 2/3
+fixed validation MAE: 0.2870
+100/100 - 23s - 230ms/step - loss: 0.3319 - mae: 0.3319
+Epoch 3/3
+fixed validation MAE: 0.2822
+100/100 - 23s - 233ms/step - loss: 0.3247 - mae: 0.3247
+cnn_gru64 / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.2954
+100/100 - 41s - 406ms/step - loss: 0.3748 - mae: 0.3748
+Epoch 2/3
+fixed validation MAE: 0.2858
+100/100 - 39s - 389ms/step - loss: 0.3283 - mae: 0.3283
+Epoch 3/3
+fixed validation MAE: 0.3014
+100/100 - 41s - 409ms/step - loss: 0.3193 - mae: 0.3193
+cnn_gru64 / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.2973
+100/100 - 41s - 406ms/step - loss: 0.3904 - mae: 0.3904
+Epoch 2/3
+fixed validation MAE: 0.2862
+100/100 - 36s - 359ms/step - loss: 0.3320 - mae: 0.3320
+Epoch 3/3
+fixed validation MAE: 0.2844
+100/100 - 39s - 393ms/step - loss: 0.3192 - mae: 0.3192
+cnn_gru64 / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3238
+100/100 - 40s - 403ms/step - loss: 0.3730 - mae: 0.3730
+Epoch 2/3
+fixed validation MAE: 0.2848
+100/100 - 39s - 393ms/step - loss: 0.3333 - mae: 0.3333
+Epoch 3/3
+fixed validation MAE: 0.2824
+100/100 - 36s - 357ms/step - loss: 0.3248 - mae: 0.3248
+cnn_gru32_gelu / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.3222
+100/100 - 30s - 304ms/step - loss: 0.3660 - mae: 0.3660
+Epoch 2/3
+fixed validation MAE: 0.2895
+100/100 - 27s - 266ms/step - loss: 0.3221 - mae: 0.3221
+Epoch 3/3
+fixed validation MAE: 0.2810
+100/100 - 33s - 330ms/step - loss: 0.3152 - mae: 0.3152
+cnn_gru32_gelu / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.3083
+100/100 - 34s - 337ms/step - loss: 0.3614 - mae: 0.3614
+Epoch 2/3
+fixed validation MAE: 0.2801
+100/100 - 34s - 338ms/step - loss: 0.3203 - mae: 0.3203
+Epoch 3/3
+fixed validation MAE: 0.2818
+100/100 - 27s - 272ms/step - loss: 0.3101 - mae: 0.3101
+cnn_gru32_gelu / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3018
+100/100 - 32s - 322ms/step - loss: 0.3694 - mae: 0.3694
+Epoch 2/3
+fixed validation MAE: 0.2838
+100/100 - 27s - 265ms/step - loss: 0.3255 - mae: 0.3255
+Epoch 3/3
+fixed validation MAE: 0.2767
+100/100 - 30s - 303ms/step - loss: 0.3193 - mae: 0.3193
+tcn / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.3163
+100/100 - 34s - 343ms/step - loss: 0.4413 - mae: 0.4413
+Epoch 2/3
+fixed validation MAE: 0.3769
+100/100 - 34s - 341ms/step - loss: 0.3458 - mae: 0.3458
+Epoch 3/3
+fixed validation MAE: 0.2964
+100/100 - 36s - 356ms/step - loss: 0.3210 - mae: 0.3210
+tcn / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.3277
+100/100 - 34s - 339ms/step - loss: 0.4102 - mae: 0.4102
+Epoch 2/3
+fixed validation MAE: 0.3822
+100/100 - 33s - 331ms/step - loss: 0.3344 - mae: 0.3344
+Epoch 3/3
+fixed validation MAE: 0.3059
+100/100 - 34s - 343ms/step - loss: 0.3183 - mae: 0.3183
+tcn / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3263
+100/100 - 35s - 347ms/step - loss: 0.4341 - mae: 0.4341
+Epoch 2/3
+fixed validation MAE: 0.3472
+100/100 - 33s - 329ms/step - loss: 0.3456 - mae: 0.3456
+Epoch 3/3
+fixed validation MAE: 0.2979
+100/100 - 33s - 332ms/step - loss: 0.3237 - mae: 0.3237
+transformer / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.4454
+100/100 - 203s - 2s/step - loss: 0.4931 - mae: 0.4931
+Epoch 2/3
+fixed validation MAE: 0.4524
+100/100 - 230s - 2s/step - loss: 0.4413 - mae: 0.4413
+Epoch 3/3
+fixed validation MAE: 0.4169
+100/100 - 321s - 3s/step - loss: 0.4289 - mae: 0.4289
+transformer / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.4298
+100/100 - 247s - 2s/step - loss: 0.5161 - mae: 0.5161
+Epoch 2/3
+fixed validation MAE: 0.4154
+100/100 - 210s - 2s/step - loss: 0.4478 - mae: 0.4478
+Epoch 3/3
+fixed validation MAE: 0.4122
+100/100 - 187s - 2s/step - loss: 0.4295 - mae: 0.4295
+transformer / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.4199
+100/100 - 187s - 2s/step - loss: 0.4959 - mae: 0.4959
+Epoch 2/3
+fixed validation MAE: 0.4128
+100/100 - 185s - 2s/step - loss: 0.4547 - mae: 0.4547
+Epoch 3/3
+fixed validation MAE: 0.4110
+100/100 - 184s - 2s/step - loss: 0.4375 - mae: 0.4375
+gru_book / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.2709
+100/100 - 50s - 502ms/step - loss: 0.3754 - mae: 0.3754
+Epoch 2/3
+fixed validation MAE: 0.2720
+100/100 - 50s - 496ms/step - loss: 0.3122 - mae: 0.3122
+Epoch 3/3
+fixed validation MAE: 0.2760
+100/100 - 47s - 468ms/step - loss: 0.3104 - mae: 0.3104
+gru_book / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.2790
+100/100 - 49s - 485ms/step - loss: 0.3290 - mae: 0.3290
+Epoch 2/3
+fixed validation MAE: 0.2704
+100/100 - 49s - 491ms/step - loss: 0.3130 - mae: 0.3130
+Epoch 3/3
+fixed validation MAE: 0.2732
+100/100 - 48s - 481ms/step - loss: 0.3092 - mae: 0.3092
+gru_book / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.2794
+100/100 - 49s - 485ms/step - loss: 0.3944 - mae: 0.3944
+Epoch 2/3
+fixed validation MAE: 0.2731
+100/100 - 48s - 483ms/step - loss: 0.3165 - mae: 0.3165
+Epoch 3/3
+fixed validation MAE: 0.2706
+100/100 - 47s - 474ms/step - loss: 0.3166 - mae: 0.3166
+cnn_gru_book / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.2992
+100/100 - 28s - 285ms/step - loss: 0.3817 - mae: 0.3817
+Epoch 2/3
+fixed validation MAE: 0.2986
+100/100 - 26s - 260ms/step - loss: 0.3340 - mae: 0.3340
+Epoch 3/3
+fixed validation MAE: 0.2898
+100/100 - 26s - 264ms/step - loss: 0.3244 - mae: 0.3244
+cnn_gru_book / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.3098
+100/100 - 29s - 294ms/step - loss: 0.3727 - mae: 0.3727
+Epoch 2/3
+fixed validation MAE: 0.2836
+100/100 - 26s - 262ms/step - loss: 0.3295 - mae: 0.3295
+Epoch 3/3
+fixed validation MAE: 0.2825
+100/100 - 26s - 256ms/step - loss: 0.3195 - mae: 0.3195
+cnn_gru_book / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3015
+100/100 - 27s - 273ms/step - loss: 0.3860 - mae: 0.3860
+Epoch 2/3
+fixed validation MAE: 0.2931
+100/100 - 26s - 258ms/step - loss: 0.3360 - mae: 0.3360
+Epoch 3/3
+fixed validation MAE: 0.2924
+100/100 - 26s - 264ms/step - loss: 0.3300 - mae: 0.3300
+cnn_k3_relu / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.3769
+100/100 - 17s - 165ms/step - loss: 0.4350 - mae: 0.4350
+Epoch 2/3
+fixed validation MAE: 0.3570
+100/100 - 15s - 150ms/step - loss: 0.3479 - mae: 0.3479
+Epoch 3/3
+fixed validation MAE: 0.3051
+100/100 - 15s - 147ms/step - loss: 0.3129 - mae: 0.3129
+cnn_k3_relu / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.3676
+100/100 - 16s - 157ms/step - loss: 0.3967 - mae: 0.3967
+Epoch 2/3
+fixed validation MAE: 0.3043
+100/100 - 16s - 159ms/step - loss: 0.3238 - mae: 0.3238
+Epoch 3/3
+fixed validation MAE: 0.3128
+100/100 - 16s - 155ms/step - loss: 0.3048 - mae: 0.3048
+cnn_k3_relu / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3834
+100/100 - 15s - 153ms/step - loss: 0.4630 - mae: 0.4630
+Epoch 2/3
+fixed validation MAE: 0.3485
+100/100 - 16s - 164ms/step - loss: 0.3652 - mae: 0.3652
+Epoch 3/3
+fixed validation MAE: 0.2997
+100/100 - 16s - 160ms/step - loss: 0.3249 - mae: 0.3249
+cnn_k5_relu / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.3785
+100/100 - 16s - 163ms/step - loss: 0.4515 - mae: 0.4515
+Epoch 2/3
+fixed validation MAE: 0.4156
+100/100 - 15s - 155ms/step - loss: 0.3451 - mae: 0.3451
+Epoch 3/3
+fixed validation MAE: 0.3024
+100/100 - 16s - 156ms/step - loss: 0.3134 - mae: 0.3134
+cnn_k5_relu / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.3636
+100/100 - 16s - 158ms/step - loss: 0.4200 - mae: 0.4200
+Epoch 2/3
+fixed validation MAE: 0.3092
+100/100 - 16s - 160ms/step - loss: 0.3309 - mae: 0.3309
+Epoch 3/3
+fixed validation MAE: 0.2946
+100/100 - 16s - 156ms/step - loss: 0.3053 - mae: 0.3053
+cnn_k5_relu / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3285
+100/100 - 16s - 162ms/step - loss: 0.4364 - mae: 0.4364
+Epoch 2/3
+fixed validation MAE: 0.2965
+100/100 - 16s - 156ms/step - loss: 0.3266 - mae: 0.3266
+Epoch 3/3
+fixed validation MAE: 0.2887
+100/100 - 17s - 171ms/step - loss: 0.3057 - mae: 0.3057
+cnn_k7_relu / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.3333
+100/100 - 18s - 178ms/step - loss: 0.4740 - mae: 0.4740
+Epoch 2/3
+fixed validation MAE: 0.3008
+100/100 - 16s - 161ms/step - loss: 0.3547 - mae: 0.3547
+Epoch 3/3
+fixed validation MAE: 0.3313
+100/100 - 18s - 181ms/step - loss: 0.3198 - mae: 0.3198
+cnn_k7_relu / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.3504
+100/100 - 17s - 169ms/step - loss: 0.4370 - mae: 0.4370
+Epoch 2/3
+fixed validation MAE: 0.2947
+100/100 - 16s - 158ms/step - loss: 0.3329 - mae: 0.3329
+Epoch 3/3
+fixed validation MAE: 0.2825
+100/100 - 16s - 158ms/step - loss: 0.3024 - mae: 0.3024
+cnn_k7_relu / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3660
+100/100 - 16s - 161ms/step - loss: 0.4585 - mae: 0.4585
+Epoch 2/3
+fixed validation MAE: 0.2991
+100/100 - 16s - 165ms/step - loss: 0.3388 - mae: 0.3388
+Epoch 3/3
+fixed validation MAE: 0.2898
+100/100 - 16s - 164ms/step - loss: 0.3093 - mae: 0.3093
+cnn_k9_relu / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.3858
+100/100 - 18s - 182ms/step - loss: 0.4718 - mae: 0.4718
+Epoch 2/3
+fixed validation MAE: 0.3108
+100/100 - 18s - 181ms/step - loss: 0.3386 - mae: 0.3386
+Epoch 3/3
+fixed validation MAE: 0.2963
+100/100 - 18s - 184ms/step - loss: 0.3105 - mae: 0.3105
+cnn_k9_relu / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.3964
+100/100 - 17s - 174ms/step - loss: 0.4540 - mae: 0.4540
+Epoch 2/3
+fixed validation MAE: 0.2903
+100/100 - 18s - 182ms/step - loss: 0.3340 - mae: 0.3340
+Epoch 3/3
+fixed validation MAE: 0.2823
+100/100 - 18s - 180ms/step - loss: 0.3059 - mae: 0.3059
+cnn_k9_relu / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3659
+100/100 - 17s - 173ms/step - loss: 0.5012 - mae: 0.5012
+Epoch 2/3
+fixed validation MAE: 0.3156
+100/100 - 17s - 165ms/step - loss: 0.3761 - mae: 0.3761
+Epoch 3/3
+fixed validation MAE: 0.3039
+100/100 - 17s - 167ms/step - loss: 0.3243 - mae: 0.3243
+cnn_k5_gelu / seed 2018
+Epoch 1/3
+fixed validation MAE: 0.3635
+100/100 - 21s - 211ms/step - loss: 0.4380 - mae: 0.4380
+Epoch 2/3
+fixed validation MAE: 0.3031
+100/100 - 20s - 197ms/step - loss: 0.3398 - mae: 0.3398
+Epoch 3/3
+fixed validation MAE: 0.3255
+100/100 - 20s - 201ms/step - loss: 0.3070 - mae: 0.3070
+cnn_k5_gelu / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.3565
+100/100 - 21s - 209ms/step - loss: 0.4104 - mae: 0.4104
+Epoch 2/3
+fixed validation MAE: 0.2965
+100/100 - 20s - 199ms/step - loss: 0.3225 - mae: 0.3225
+Epoch 3/3
+fixed validation MAE: 0.2978
+100/100 - 21s - 206ms/step - loss: 0.2949 - mae: 0.2949
+cnn_k5_gelu / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.3459
+100/100 - 21s - 215ms/step - loss: 0.4318 - mae: 0.4318
+Epoch 2/3
+fixed validation MAE: 0.3000
+100/100 - 20s - 201ms/step - loss: 0.3208 - mae: 0.3208
+Epoch 3/3
+fixed validation MAE: 0.2869
+100/100 - 20s - 203ms/step - loss: 0.2952 - mae: 0.2952
+Done. Results are in /home/rstudio/project/jena-temperature/results-exploration
+Starting matched PACF ablation: Tue Dec 22 05:57:16 PM UTC 2026
+
+Attaching package: ‘tensorflow’
+
+The following objects are masked from ‘package:keras3’:
+
+    set_random_seed, shape
+
+lstm64 / seed 2018
+/root/.cache/R/reticulate/uv/cache/archive-v0/hGLhjPF-um4e2Rgy/lib/python3.13/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a generator. The generator is expected to yield already-shuffled data.
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/3
+fixed validation MAE: 0.2856
+100/100 - 92s - 921ms/step - loss: 0.3251 - mae: 0.3251
+Epoch 2/3
+fixed validation MAE: 0.2810
+100/100 - 92s - 919ms/step - loss: 0.3019 - mae: 0.3019
+Epoch 3/3
+fixed validation MAE: 0.2703
+100/100 - 93s - 926ms/step - loss: 0.2986 - mae: 0.2986
+lstm64 / seed 2019
+Epoch 1/3
+fixed validation MAE: 0.2721
+100/100 - 94s - 941ms/step - loss: 0.3306 - mae: 0.3306
+Epoch 2/3
+fixed validation MAE: 0.2692
+100/100 - 91s - 913ms/step - loss: 0.2983 - mae: 0.2983
+Epoch 3/3
+fixed validation MAE: 0.2709
+100/100 - 93s - 933ms/step - loss: 0.2962 - mae: 0.2962
+lstm64 / seed 2020
+Epoch 1/3
+fixed validation MAE: 0.2752
+100/100 - 95s - 954ms/step - loss: 0.3197 - mae: 0.3197
+Epoch 2/3
+fixed validation MAE: 0.2791
+100/100 - 94s - 940ms/step - loss: 0.2998 - mae: 0.2998
+Epoch 3/3
+fixed validation MAE: 0.2691
+100/100 - 95s - 949ms/step - loss: 0.3014 - mae: 0.3014
+Done. Results are in /home/rstudio/project/jena-temperature/results-pacf
+All exploration stages completed: Tue Dec 22 06:12:03 PM UTC 2026

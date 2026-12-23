@@ -1,0 +1,2 @@
+"model_id","seed","epochs","test_mae","seconds"
+"cnn_book",2018,2,0.654663310056787,3.287

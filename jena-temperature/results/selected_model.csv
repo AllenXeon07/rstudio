@@ -1,0 +1,2 @@
+"model_id","val_mae_mean","val_mae_sd","selected_epochs","seconds_mean"
+"lstm64",0.259260826517169,0.00839380327075542,4,251.052333333333

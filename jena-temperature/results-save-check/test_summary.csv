@@ -1,0 +1,2 @@
+"model_id","epochs","test_mae_mean","test_mae_sd","seconds_mean"
+"cnn_book",2,0.654663310056787,NA,3.287

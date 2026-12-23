@@ -8,6 +8,8 @@ The [RNN chicken price forecasting assignment](rnn-chicken-price/report.md) incl
 
 The [IMDB sentiment classification with a 1D convnet assignment](imdb-convnet-1d/report.md) compares a 1D convnet with an LSTM and includes the results, plots, and R notebooks for Google Colab.
 
+The [Jena temperature forecasting scenario](jena-temperature/report.md) provides a reproducible Conv1D, recurrent, TCN, and Transformer experiment grid based on the sequence-processing material.
+
 ## Quick Start
 
 ```bash

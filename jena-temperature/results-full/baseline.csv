@@ -1,0 +1,5 @@
+"split","baseline","mae"
+"validation","persistence",0.278838168649701
+"validation","daily",0.365765348960435
+"test","persistence",0.292742552713208
+"test","daily",0.388651515023689

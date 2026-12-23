@@ -1,0 +1,2 @@
+"model_id","seed","epoch","loss","val_loss","seconds"
+"gru_book",2018,1,0.321869403123856,0.270149244914638,122.154

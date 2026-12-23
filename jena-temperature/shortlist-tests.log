@@ -1,0 +1,147 @@
+Starting shortlisted model tests: Wed Dec 23 12:31:11 AM UTC 2026
+
+Attaching package: ‘tensorflow’
+
+The following objects are masked from ‘package:keras3’:
+
+    set_random_seed, shape
+
+TEST lstm64 / seed 2018 / 3 epochs
+/root/.cache/R/reticulate/uv/cache/archive-v0/hGLhjPF-um4e2Rgy/lib/python3.13/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a generator. The generator is expected to yield already-shuffled data.
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/3
+100/100 - 18s - 176ms/step - loss: 0.3214 - mae: 0.3214
+Epoch 2/3
+100/100 - 19s - 185ms/step - loss: 0.2981 - mae: 0.2981
+Epoch 3/3
+100/100 - 21s - 208ms/step - loss: 0.2918 - mae: 0.2918
+MODEL SAVED: jena-temperature/results-test-shortlist/lstm64_seed_2018.keras
+TEST RESULT lstm64 / seed 2018: MAE 0.280382
+TEST lstm64 / seed 2019 / 3 epochs
+Epoch 1/3
+100/100 - 22s - 222ms/step - loss: 0.3228 - mae: 0.3228
+Epoch 2/3
+100/100 - 17s - 175ms/step - loss: 0.2976 - mae: 0.2976
+Epoch 3/3
+100/100 - 18s - 182ms/step - loss: 0.2903 - mae: 0.2903
+MODEL SAVED: jena-temperature/results-test-shortlist/lstm64_seed_2019.keras
+TEST RESULT lstm64 / seed 2019: MAE 0.294823
+TEST lstm64 / seed 2020 / 3 epochs
+Epoch 1/3
+100/100 - 19s - 188ms/step - loss: 0.3267 - mae: 0.3267
+Epoch 2/3
+100/100 - 21s - 213ms/step - loss: 0.2993 - mae: 0.2993
+Epoch 3/3
+100/100 - 18s - 177ms/step - loss: 0.2912 - mae: 0.2912
+MODEL SAVED: jena-temperature/results-test-shortlist/lstm64_seed_2020.keras
+TEST RESULT lstm64 / seed 2020: MAE 0.280687
+TEST gru64 / seed 2018 / 3 epochs
+Epoch 1/3
+100/100 - 21s - 211ms/step - loss: 0.3227 - mae: 0.3227
+Epoch 2/3
+100/100 - 20s - 201ms/step - loss: 0.3035 - mae: 0.3035
+Epoch 3/3
+100/100 - 19s - 186ms/step - loss: 0.2979 - mae: 0.2979
+MODEL SAVED: jena-temperature/results-test-shortlist/gru64_seed_2018.keras
+TEST RESULT gru64 / seed 2018: MAE 0.282667
+TEST gru64 / seed 2019 / 3 epochs
+Epoch 1/3
+100/100 - 19s - 189ms/step - loss: 0.3217 - mae: 0.3217
+Epoch 2/3
+100/100 - 22s - 218ms/step - loss: 0.3001 - mae: 0.3001
+Epoch 3/3
+100/100 - 19s - 188ms/step - loss: 0.2955 - mae: 0.2955
+MODEL SAVED: jena-temperature/results-test-shortlist/gru64_seed_2019.keras
+TEST RESULT gru64 / seed 2019: MAE 0.286347
+TEST gru64 / seed 2020 / 3 epochs
+Epoch 1/3
+100/100 - 19s - 191ms/step - loss: 0.3332 - mae: 0.3332
+Epoch 2/3
+100/100 - 22s - 217ms/step - loss: 0.3028 - mae: 0.3028
+Epoch 3/3
+100/100 - 18s - 182ms/step - loss: 0.2962 - mae: 0.2962
+MODEL SAVED: jena-temperature/results-test-shortlist/gru64_seed_2020.keras
+TEST RESULT gru64 / seed 2020: MAE 0.291019
+TEST gru32 / seed 2018 / 3 epochs
+Epoch 1/3
+100/100 - 12s - 116ms/step - loss: 0.3508 - mae: 0.3508
+Epoch 2/3
+100/100 - 10s - 101ms/step - loss: 0.3034 - mae: 0.3034
+Epoch 3/3
+100/100 - 13s - 126ms/step - loss: 0.2976 - mae: 0.2976
+MODEL SAVED: jena-temperature/results-test-shortlist/gru32_seed_2018.keras
+TEST RESULT gru32 / seed 2018: MAE 0.279999
+TEST gru32 / seed 2019 / 3 epochs
+Epoch 1/3
+100/100 - 11s - 111ms/step - loss: 0.3123 - mae: 0.3123
+Epoch 2/3
+100/100 - 13s - 133ms/step - loss: 0.2990 - mae: 0.2990
+Epoch 3/3
+100/100 - 10s - 99ms/step - loss: 0.2948 - mae: 0.2948
+MODEL SAVED: jena-temperature/results-test-shortlist/gru32_seed_2019.keras
+TEST RESULT gru32 / seed 2019: MAE 0.288447
+TEST gru32 / seed 2020 / 3 epochs
+Epoch 1/3
+100/100 - 14s - 143ms/step - loss: 0.3742 - mae: 0.3742
+Epoch 2/3
+100/100 - 10s - 97ms/step - loss: 0.3045 - mae: 0.3045
+Epoch 3/3
+100/100 - 10s - 99ms/step - loss: 0.2976 - mae: 0.2976
+MODEL SAVED: jena-temperature/results-test-shortlist/gru32_seed_2020.keras
+TEST RESULT gru32 / seed 2020: MAE 0.282697
+TEST cnn_gru32_gelu / seed 2018 / 3 epochs
+Epoch 1/3
+100/100 - 8s - 80ms/step - loss: 0.3538 - mae: 0.3538
+Epoch 2/3
+100/100 - 7s - 72ms/step - loss: 0.3164 - mae: 0.3164
+Epoch 3/3
+100/100 - 7s - 72ms/step - loss: 0.3089 - mae: 0.3089
+MODEL SAVED: jena-temperature/results-test-shortlist/cnn_gru32_gelu_seed_2018.keras
+TEST RESULT cnn_gru32_gelu / seed 2018: MAE 0.297872
+TEST cnn_gru32_gelu / seed 2019 / 3 epochs
+Epoch 1/3
+100/100 - 8s - 78ms/step - loss: 0.3537 - mae: 0.3537
+Epoch 2/3
+100/100 - 7s - 69ms/step - loss: 0.3125 - mae: 0.3125
+Epoch 3/3
+100/100 - 7s - 70ms/step - loss: 0.3043 - mae: 0.3043
+MODEL SAVED: jena-temperature/results-test-shortlist/cnn_gru32_gelu_seed_2019.keras
+TEST RESULT cnn_gru32_gelu / seed 2019: MAE 0.299797
+TEST cnn_gru32_gelu / seed 2020 / 3 epochs
+Epoch 1/3
+100/100 - 8s - 80ms/step - loss: 0.3645 - mae: 0.3645
+Epoch 2/3
+100/100 - 10s - 96ms/step - loss: 0.3184 - mae: 0.3184
+Epoch 3/3
+100/100 - 8s - 84ms/step - loss: 0.3075 - mae: 0.3075
+MODEL SAVED: jena-temperature/results-test-shortlist/cnn_gru32_gelu_seed_2020.keras
+TEST RESULT cnn_gru32_gelu / seed 2020: MAE 0.299204
+TEST cnn_gru_book / seed 2018 / 3 epochs
+Epoch 1/3
+100/100 - 7s - 75ms/step - loss: 0.3717 - mae: 0.3717
+Epoch 2/3
+100/100 - 6s - 64ms/step - loss: 0.3295 - mae: 0.3295
+Epoch 3/3
+100/100 - 8s - 77ms/step - loss: 0.3178 - mae: 0.3178
+MODEL SAVED: jena-temperature/results-test-shortlist/cnn_gru_book_seed_2018.keras
+TEST RESULT cnn_gru_book / seed 2018: MAE 0.310593
+TEST cnn_gru_book / seed 2019 / 3 epochs
+Epoch 1/3
+100/100 - 7s - 74ms/step - loss: 0.3636 - mae: 0.3636
+Epoch 2/3
+100/100 - 6s - 62ms/step - loss: 0.3210 - mae: 0.3210
+Epoch 3/3
+100/100 - 8s - 76ms/step - loss: 0.3101 - mae: 0.3101
+MODEL SAVED: jena-temperature/results-test-shortlist/cnn_gru_book_seed_2019.keras
+TEST RESULT cnn_gru_book / seed 2019: MAE 0.316491
+TEST cnn_gru_book / seed 2020 / 3 epochs
+Epoch 1/3
+100/100 - 8s - 77ms/step - loss: 0.3827 - mae: 0.3827
+Epoch 2/3
+100/100 - 6s - 62ms/step - loss: 0.3309 - mae: 0.3309
+Epoch 3/3
+100/100 - 7s - 71ms/step - loss: 0.3138 - mae: 0.3138
+MODEL SAVED: jena-temperature/results-test-shortlist/cnn_gru_book_seed_2020.keras
+TEST RESULT cnn_gru_book / seed 2020: MAE 0.314842
+TEST STAGE DONE: /home/rstudio/project/jena-temperature/results-test-shortlist
+JOB COMPLETE: all five configurations were evaluated.

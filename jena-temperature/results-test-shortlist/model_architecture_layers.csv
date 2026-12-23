@@ -1,0 +1,43 @@
+"model_id","model","position","label","type"
+"gru32","GRU 32 · 4.641 parameter",1,"Input
+240 × 14","input"
+"gru32","GRU 32 · 4.641 parameter",2,"GRU 32
+→ 32","recurrent"
+"gru32","GRU 32 · 4.641 parameter",3,"Dense linear
+→ 1","output"
+"lstm64","LSTM 64 · 20.289 parameter",1,"Input
+240 × 14","input"
+"lstm64","LSTM 64 · 20.289 parameter",2,"LSTM 64
+→ 64","recurrent"
+"lstm64","LSTM 64 · 20.289 parameter",3,"Dense linear
+→ 1","output"
+"gru64","GRU 64 · 15.425 parameter",1,"Input
+240 × 14","input"
+"gru64","GRU 64 · 15.425 parameter",2,"GRU 64
+→ 64","recurrent"
+"gru64","GRU 64 · 15.425 parameter",3,"Dense linear
+→ 1","output"
+"cnn_gru32_gelu","Conv1D + GRU 32 (GELU) · 13.793 parameter",1,"Input
+240 × 14","input"
+"cnn_gru32_gelu","Conv1D + GRU 32 (GELU) · 13.793 parameter",2,"Conv1D k=5
+GELU → 236 × 32","conv"
+"cnn_gru32_gelu","Conv1D + GRU 32 (GELU) · 13.793 parameter",3,"Max pool 3
+→ 78 × 32","pool"
+"cnn_gru32_gelu","Conv1D + GRU 32 (GELU) · 13.793 parameter",4,"Conv1D k=5
+GELU → 74 × 32","conv"
+"cnn_gru32_gelu","Conv1D + GRU 32 (GELU) · 13.793 parameter",5,"GRU 32
+→ 32","recurrent"
+"cnn_gru32_gelu","Conv1D + GRU 32 (GELU) · 13.793 parameter",6,"Dense linear
+→ 1","output"
+"cnn_gru_book","Conv1D + GRU (buku) · 13.793 parameter",1,"Input
+240 × 14","input"
+"cnn_gru_book","Conv1D + GRU (buku) · 13.793 parameter",2,"Conv1D k=5
+ReLU → 236 × 32","conv"
+"cnn_gru_book","Conv1D + GRU (buku) · 13.793 parameter",3,"Max pool 3
+→ 78 × 32","pool"
+"cnn_gru_book","Conv1D + GRU (buku) · 13.793 parameter",4,"Conv1D k=5
+ReLU → 74 × 32","conv"
+"cnn_gru_book","Conv1D + GRU (buku) · 13.793 parameter",5,"GRU 32
+→ 32","recurrent"
+"cnn_gru_book","Conv1D + GRU (buku) · 13.793 parameter",6,"Dense linear
+→ 1","output"

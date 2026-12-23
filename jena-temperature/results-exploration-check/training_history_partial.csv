@@ -1,0 +1,2 @@
+"model_id","seed","epoch","loss","val_loss","seconds"
+"cnn_k3_relu",2018,1,0.430515050888062,0.390550039637471,18.121

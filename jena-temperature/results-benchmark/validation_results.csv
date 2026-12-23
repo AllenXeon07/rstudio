@@ -1,0 +1,2 @@
+"model_id","seed","best_val_mae","best_epoch","seconds"
+"gru_book",2018,0.270149244914638,1,122.154

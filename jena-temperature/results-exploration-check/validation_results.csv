@@ -1,0 +1,2 @@
+"model_id","seed","best_val_mae","best_epoch","seconds"
+"cnn_k3_relu",2018,0.390550039637471,1,18.121
